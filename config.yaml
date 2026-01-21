@@ -1,0 +1,21 @@
+camera:
+  device_id: 1
+  fps: 30
+  height: 720
+  width: 1280
+detection:
+  enable_landmarks: true
+  min_confidence: 0.5
+display:
+  show_info_panel: true
+  show_landmarks: true
+emotion:
+  enabled: true
+  threshold: 0.3
+recognition:
+  known_faces_dir: data/known_faces
+  tolerance: 0.4
+recording:
+  fps: 30
+  quality: high
+  record_only_faces: false

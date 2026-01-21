@@ -1,0 +1,23 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+
+# Python files
+*.py text eol=lf
+
+# Batch files (Windows)
+*.bat text eol=crlf
+
+# Config files
+*.yaml text eol=lf
+*.yml text eol=lf
+*.txt text eol=lf
+*.md text eol=lf
+
+# Binary files
+*.jpg binary
+*.png binary
+*.jpeg binary
+*.bmp binary
+*.mp4 binary
+*.avi binary
+*.mov binary

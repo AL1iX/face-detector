@@ -1,0 +1,19 @@
+# Face Detector - Production-ready dependencies
+# All packages install via pip without compilation on Windows
+
+opencv-python>=4.8.0,<5.0.0
+numpy>=1.24.0  # Compatible with both numpy 1.x and 2.x
+Pillow>=10.0.0
+pyyaml>=6.0
+mediapipe>=0.10.30
+insightface>=0.7.3
+onnxruntime>=1.16.0
+
+# Fix for Python 3.13 compatibility: onnx and ml_dtypes version compatibility
+onnx>=1.20.0  # Fixed compatibility with Python 3.13
+ml_dtypes>=0.5.0  # Fixed compatibility with Python 3.13
+
+# Additional features
+fer>=22.5.0  # Facial Expression Recognition for emotion analysis
+matplotlib>=3.7.0  # For statistics plots
+pandas>=2.0.0  # For statistics data handling
